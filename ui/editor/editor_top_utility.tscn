@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://b7scnc57c7hps"]
+
+[ext_resource type="Script" uid="uid://bf1n7fvowh777" path="res://ui/editor/editor_top_utility.gd" id="1_ivs2g"]
+
+[node name="EditorTopUtility" type="Control" unique_id=2025853157]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ivs2g")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=823547134]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="IVid" type="Button" parent="HBoxContainer" unique_id=1668156128]
+layout_mode = 2
+text = "Import Video"
+
+[node name="SVid" type="Button" parent="HBoxContainer" unique_id=886928788]
+layout_mode = 2
+text = "Select Video Preset
+"
+
+[node name="SFil" type="Button" parent="HBoxContainer" unique_id=756123549]
+layout_mode = 2
+text = "Select Filter Preset"
+
+[connection signal="pressed" from="HBoxContainer/IVid" to="." method="_on_i_vid_pressed"]
+[connection signal="pressed" from="HBoxContainer/SVid" to="." method="_on_s_vid_pressed"]
+[connection signal="pressed" from="HBoxContainer/SFil" to="." method="_on_s_fil_pressed"]

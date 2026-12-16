@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ColorNoiseVideo" format=3 uid="uid://ocgcfygxxjrw"]
+
+[ext_resource type="Script" uid="uid://bc10uu53qd8h2" path="res://preset/videos/color_noise/color_noise.gd" id="1_oop2t"]
+[ext_resource type="Shader" uid="uid://drr53l0mwlk8b" path="res://preset/videos/color_noise/color_noise.gdshader" id="2_iq0mm"]
+
+[resource]
+script = ExtResource("1_oop2t")
+shader = ExtResource("2_iq0mm")
+metadata/_custom_type_script = "uid://ndklm51y1djt"

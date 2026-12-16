@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://s400ixp12g42"]
+
+[ext_resource type="PackedScene" uid="uid://b7scnc57c7hps" path="res://ui/editor/editor_top_utility.tscn" id="1_u5c6s"]
+[ext_resource type="PackedScene" uid="uid://cbsc844oi7imb" path="res://ui/editor/editor_window.tscn" id="2_yg8xk"]
+
+[node name="MainEditor" type="Control" unique_id=159001706]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1871121986]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EditorTopUtility" parent="VBoxContainer" unique_id=2025853157 instance=ExtResource("1_u5c6s")]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="EditorWindow" parent="VBoxContainer" unique_id=320823006 instance=ExtResource("2_yg8xk")]
+layout_mode = 2
+size_flags_vertical = 3

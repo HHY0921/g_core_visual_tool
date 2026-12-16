@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cdi2fcxlx0qmh"]
+
+[ext_resource type="Script" uid="uid://dp6ax04v71tvn" path="res://ui/param_ui.gd" id="1_e5obi"]
+
+[node name="ParamUi" type="VBoxContainer" unique_id=1928191072]
+script = ExtResource("1_e5obi")

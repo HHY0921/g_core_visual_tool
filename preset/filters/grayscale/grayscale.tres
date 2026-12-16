@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="GrayscaleFilter" format=3 uid="uid://dkf5gxiwlhrg0"]
+
+[ext_resource type="Script" uid="uid://bo16e8qm845wx" path="res://preset/filters/grayscale/grayscale_filter.gd" id="1_l6018"]
+[ext_resource type="Shader" uid="uid://bc7n42j17cskm" path="res://preset/filters/grayscale/grayscale.gdshader" id="2_ymywm"]
+
+[resource]
+script = ExtResource("1_l6018")
+shader = ExtResource("2_ymywm")
+metadata/_custom_type_script = "uid://cmp1jq65uwrrl"
